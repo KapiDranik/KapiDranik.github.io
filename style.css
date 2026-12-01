@@ -42,3 +42,7 @@ body {
   font-size: 4.8vmin;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
 }
+
+.overlay-text--second {
+  top: 60%;
+}
